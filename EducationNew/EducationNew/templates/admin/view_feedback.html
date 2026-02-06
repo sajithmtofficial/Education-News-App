@@ -1,0 +1,26 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+<table width="249" border="1">
+  <tr>
+    <th width="10" scope="col">#</th>
+    <th width="82" scope="col">User_info</th>
+    <th width="81" scope="col">Feedback</th>
+    <th width="48" scope="col">Date</th>
+  </tr>
+    {% for i in data %}
+  <tr>
+    <td>{{ forloop.counter }}</td>
+    <td>{{ i.USER.name }}<br>{{ i.USER.phone }}<br>{{ i.USER.email }}</td>
+    <td>{{ i.feedback }}</td>
+    <td>{{ i.date }}</td>
+  </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
